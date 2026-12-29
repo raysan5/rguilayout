@@ -533,7 +533,7 @@ int main(int argc, char *argv[])
 
     // Rectangles used on controls preview drawing, copied from palette
     // NOTE 1: [x, y] position is set on mouse movement and considering snap mode
-    // NOTE 2: Recalculated after GuiControlsPalette(), in case bounds change 
+    // NOTE 2: Recalculated after GuiControlsPalette(), in case bounds change
     Rectangle defaultRec[GUI_CONTROLS_PALETTE_COUNT] = { 0 };
     //-----------------------------------------------------------------------------------
 
@@ -3222,7 +3222,7 @@ int main(int argc, char *argv[])
 
             // GUI: Layout Code Generation Window
             //----------------------------------------------------------------------------------------
-            GuiWindowCodegen((Rectangle){ GetScreenWidth()/2.0f - 1024/2, GetScreenHeight()/2.0f - 640/2, 1024, 640 }, 
+            GuiWindowCodegen((Rectangle){ GetScreenWidth()/2.0f - 1024/2, GetScreenHeight()/2.0f - 640/2, 1024, 640 },
                 "#7#Code Generation Window", &windowCodegenState);
 
             if (windowCodegenState.btnLoadCustomTemplatePressed)
